@@ -1,10 +1,6 @@
 services:
   react-demo:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    image: react-demo:latest
-    container_name: react-demo
+    image: "mustaqueemdev/react-demo:latest"
     ports:
       - "8080:80"
     # restart: unless-stopped
