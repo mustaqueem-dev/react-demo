@@ -12,7 +12,7 @@ COPY . .
 RUN npm run build
 
 # -------- Stage 2: Serve with Nginx --------
-FROM nginx:1.27-alpine AS production
+FROM nginx:stable-alpine-slim AS production
 
 # Remove default Nginx site config and add custom SPA config
 RUN rm -f /etc/nginx/conf.d/default.conf
