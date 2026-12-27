@@ -1,0 +1,16 @@
+services:
+  react-demo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: react-demo:latest
+    container_name: react-demo
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s

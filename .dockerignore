@@ -6,4 +6,5 @@ dist
 .DS_Store
 README.md
 Dockerfile
+docker-compose.yml
 .dockerignore

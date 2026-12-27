@@ -16,4 +16,16 @@ docker build -t react-demo .
 docker run -d --name react-demo -p 8080:80 react-demo
 ```
 
+## Build & run with Docker Compose
+
+```bash
+docker compose up -d --build
+```
+
+Stop and remove container:
+
+```bash
+docker compose down
+```
+
 Open http://localhost:8080 (health check: http://localhost:8080/health).
